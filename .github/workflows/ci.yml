@@ -1,0 +1,21 @@
+name: ci
+on: [push, pull_request]
+env:
+  MLFLOW_DISABLE_TELEMETRY: "true"
+  MLFLOW_DISABLE_AGENT_HINT: "1"
+jobs:
+  test-and-train:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+      - name: Training pipeline with quality gate (fails the build if the gate fails)
+        env: { MLFLOW_TRACKING_URI: "sqlite:///mlflow.db" }
+        run: python scripts/pipeline.py --train-months 0 1 --holdout-month 2 --trigger ci
+      - name: Simulate a year in production
+        run: python scripts/simulate.py --months 12 --out results/simulation.json
+      - uses: actions/upload-artifact@v4
+        with: { name: results, path: results/ }

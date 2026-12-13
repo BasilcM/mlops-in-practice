@@ -1,0 +1,221 @@
+{
+  "months": [
+    {
+      "month": 2,
+      "auc_never": 0.7678,
+      "auc_scheduled": 0.7678,
+      "auc_triggered": 0.7678,
+      "status": "ok",
+      "psi_monthly_charges": 0.002,
+      "psi_payment_method": 0.001,
+      "psi_prediction": 0.005,
+      "actual_churn": 0.3064,
+      "pred_churn_never": 0.2987,
+      "pred_churn_triggered": 0.2987,
+      "reasons": [],
+      "action": "none"
+    },
+    {
+      "month": 3,
+      "auc_never": 0.76,
+      "auc_scheduled": 0.767,
+      "auc_triggered": 0.76,
+      "status": "ok",
+      "psi_monthly_charges": 0.002,
+      "psi_payment_method": 0.0,
+      "psi_prediction": 0.005,
+      "actual_churn": 0.3224,
+      "pred_churn_never": 0.3039,
+      "pred_churn_triggered": 0.3039,
+      "reasons": [],
+      "action": "none"
+    },
+    {
+      "month": 4,
+      "auc_never": 0.7618,
+      "auc_scheduled": 0.7667,
+      "auc_triggered": 0.7618,
+      "status": "ok",
+      "psi_monthly_charges": 0.003,
+      "psi_payment_method": 0.0,
+      "psi_prediction": 0.003,
+      "actual_churn": 0.3018,
+      "pred_churn_never": 0.3025,
+      "pred_churn_triggered": 0.3025,
+      "reasons": [],
+      "action": "none"
+    },
+    {
+      "month": 5,
+      "auc_never": 0.7646,
+      "auc_scheduled": 0.7773,
+      "auc_triggered": 0.7646,
+      "status": "ok",
+      "psi_monthly_charges": 0.02,
+      "psi_payment_method": 0.0,
+      "psi_prediction": 0.015,
+      "actual_churn": 0.3258,
+      "pred_churn_never": 0.3313,
+      "pred_churn_triggered": 0.3313,
+      "reasons": [],
+      "action": "none"
+    },
+    {
+      "month": 6,
+      "auc_never": 0.7919,
+      "auc_scheduled": 0.7981,
+      "auc_triggered": 0.7919,
+      "status": "retrain",
+      "psi_monthly_charges": 0.042,
+      "psi_payment_method": 1.589,
+      "psi_prediction": 0.025,
+      "actual_churn": 0.3724,
+      "pred_churn_never": 0.3438,
+      "pred_churn_triggered": 0.3438,
+      "reasons": [
+        "payment_method PSI 1.59"
+      ],
+      "action": "retrained -> v2 promoted"
+    },
+    {
+      "month": 7,
+      "auc_never": 0.7841,
+      "auc_scheduled": 0.7899,
+      "auc_triggered": 0.7901,
+      "status": "warn",
+      "psi_monthly_charges": 0.019,
+      "psi_payment_method": 0.117,
+      "psi_prediction": 0.019,
+      "actual_churn": 0.3994,
+      "pred_churn_never": 0.3649,
+      "pred_churn_triggered": 0.3812,
+      "reasons": [
+        "payment_method PSI 0.12"
+      ],
+      "action": "none"
+    },
+    {
+      "month": 8,
+      "auc_never": 0.7799,
+      "auc_scheduled": 0.8065,
+      "auc_triggered": 0.796,
+      "status": "warn",
+      "psi_monthly_charges": 0.057,
+      "psi_payment_method": 0.127,
+      "psi_prediction": 0.055,
+      "actual_churn": 0.4326,
+      "pred_churn_never": 0.3838,
+      "pred_churn_triggered": 0.4068,
+      "reasons": [
+        "payment_method PSI 0.13"
+      ],
+      "action": "none"
+    },
+    {
+      "month": 9,
+      "auc_never": 0.7992,
+      "auc_scheduled": 0.8259,
+      "auc_triggered": 0.8183,
+      "status": "warn",
+      "psi_monthly_charges": 0.092,
+      "psi_payment_method": 0.117,
+      "psi_prediction": 0.102,
+      "actual_churn": 0.473,
+      "pred_churn_never": 0.4052,
+      "pred_churn_triggered": 0.4303,
+      "reasons": [
+        "support_calls PSI 0.11",
+        "payment_method PSI 0.12",
+        "prediction PSI 0.10"
+      ],
+      "action": "none"
+    },
+    {
+      "month": 10,
+      "auc_never": 0.8073,
+      "auc_scheduled": 0.8427,
+      "auc_triggered": 0.825,
+      "status": "warn",
+      "psi_monthly_charges": 0.157,
+      "psi_payment_method": 0.126,
+      "psi_prediction": 0.145,
+      "actual_churn": 0.5064,
+      "pred_churn_never": 0.4264,
+      "pred_churn_triggered": 0.4518,
+      "reasons": [
+        "monthly_charges PSI 0.16",
+        "support_calls PSI 0.16",
+        "payment_method PSI 0.13",
+        "prediction PSI 0.15"
+      ],
+      "action": "none"
+    },
+    {
+      "month": 11,
+      "auc_never": 0.8171,
+      "auc_scheduled": 0.8563,
+      "auc_triggered": 0.8375,
+      "status": "warn",
+      "psi_monthly_charges": 0.194,
+      "psi_payment_method": 0.139,
+      "psi_prediction": 0.202,
+      "actual_churn": 0.5402,
+      "pred_churn_never": 0.4417,
+      "pred_churn_triggered": 0.472,
+      "reasons": [
+        "monthly_charges PSI 0.19",
+        "support_calls PSI 0.23",
+        "payment_method PSI 0.14",
+        "prediction PSI 0.20"
+      ],
+      "action": "none"
+    },
+    {
+      "month": 12,
+      "auc_never": 0.8184,
+      "auc_scheduled": 0.8683,
+      "auc_triggered": 0.8405,
+      "status": "retrain",
+      "psi_monthly_charges": 0.289,
+      "psi_payment_method": 0.123,
+      "psi_prediction": 0.277,
+      "actual_churn": 0.5844,
+      "pred_churn_never": 0.4637,
+      "pred_churn_triggered": 0.4954,
+      "reasons": [
+        "payment_method PSI 0.12",
+        "prediction PSI 0.28",
+        "monthly_charges PSI 0.29",
+        "support_calls PSI 0.33"
+      ],
+      "action": "retrained -> v3 promoted"
+    },
+    {
+      "month": 13,
+      "auc_never": 0.8282,
+      "auc_scheduled": 0.8806,
+      "auc_triggered": 0.8773,
+      "status": "ok",
+      "psi_monthly_charges": 0.024,
+      "psi_payment_method": 0.001,
+      "psi_prediction": 0.022,
+      "actual_churn": 0.6022,
+      "pred_churn_never": 0.4841,
+      "pred_churn_triggered": 0.5965,
+      "reasons": [],
+      "action": "none"
+    }
+  ],
+  "mean_auc": {
+    "never": 0.79,
+    "scheduled": 0.8123,
+    "triggered": 0.8026
+  },
+  "retrains": {
+    "scheduled": 12,
+    "triggered": 2
+  },
+  "drift_start": 5,
+  "rows_per_month": 5000,
+  "runtime_s": 24.5
+}
